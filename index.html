@@ -50,13 +50,13 @@
   .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;
     height:60px;max-width:980px}
   .brand{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--ink-faint);white-space:nowrap}
+    color:var(--ink-faint);white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
   .brand b{color:var(--ink);font-weight:600}
   .sibling{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;
-    color:var(--ink-faint);text-decoration:none;white-space:nowrap}
+    color:var(--ink-faint);text-decoration:none;white-space:nowrap;flex:none}
   .sibling:hover{color:var(--teal)}
   .sibling b{color:var(--ink-soft);font-weight:600}
-  @media(max-width:560px){ .sibling .lbl{display:none} }
+  @media(max-width:640px){ .sibling .lbl{display:none} .brand .sub{display:none} }
 
   /* ---------- hero ---------- */
   header.hero{padding:72px 0 30px;text-align:center}
@@ -188,7 +188,7 @@
 
 <div class="topbar">
   <div class="wrap">
-    <div class="brand"><b>It's Just an Experiment</b> &nbsp;·&nbsp; tiny experiments &amp; growth loops</div>
+    <div class="brand"><b>It's Just an Experiment</b><span class="sub"> &nbsp;·&nbsp; tiny experiments &amp; growth loops</span></div>
     <a class="sibling" href="/convex/"><span class="lbl">Sibling essay&nbsp;·&nbsp;</span><b>It's Just Math →</b></a>
   </div>
 </div>
@@ -196,7 +196,7 @@
 <header class="hero">
   <div class="wrap">
     <div class="eyebrow">An interactive note on tiny experiments</div>
-    <h1>It's&nbsp;Just&nbsp;an&nbsp;Experiment</h1>
+    <h1>It's Just an Experiment</h1>
     <p class="lede">Three games that show why a <em>drifting</em> world rewards loops over ladders, why a small, repeatable promise is almost impossible to fail, and why many tiny reversible bets quietly beat one big plan — after Anne-Laure Le Cunff's <em>Tiny Experiments</em>.</p>
     <div class="scrollhint">↓ &nbsp; play the first game</div>
   </div>
